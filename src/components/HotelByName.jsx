@@ -1,7 +1,7 @@
 import useFetch from "../useFetch"
 
 const HotelByName =({name})=>{
-    const{data,loading,error}=useFetch(`http://localhost:3000/hotels/${name}`)
+    const{data,loading,error}=useFetch(`https://hotel-backend-gray.vercel.app/hotels/${name}`)
     // console.log(data)
     if(loading) return <p>Loading...</p>
     return(
