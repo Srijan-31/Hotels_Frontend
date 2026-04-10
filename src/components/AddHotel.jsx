@@ -39,7 +39,7 @@ const AddHotel=()=>{
         }
         console.log(formattedData)
         try{
-            const response=await fetch("http://localhost:3000/hotels",
+            const response=await fetch("https://hotel-backend-gray.vercel.app/hotels",
                 {
                     method:"POST",
                     headers:{
